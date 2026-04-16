@@ -1,0 +1,25 @@
+Merge branch 'master' of https://github.com/Archana-verse/Avigo
+
+# Conflicts:
+#	backend/main.py
+#	frontend/node_modules/.vite/deps/@tanstack_react-query.js
+#	frontend/node_modules/.vite/deps/@tanstack_react-query.js.map
+#	frontend/node_modules/.vite/deps/_metadata.json
+#	frontend/node_modules/.vite/deps/chunk-GDAVJ4BE.js
+#	frontend/node_modules/.vite/deps/chunk-GDAVJ4BE.js.map
+#	frontend/node_modules/.vite/deps/chunk-UCCV5VIO.js
+#	frontend/node_modules/.vite/deps/chunk-UCCV5VIO.js.map
+#	frontend/node_modules/.vite/deps/chunk-YGWRPJS4.js
+#	frontend/node_modules/.vite/deps/chunk-YGWRPJS4.js.map
+#	frontend/node_modules/.vite/deps/lucide-react.js
+#	frontend/node_modules/.vite/deps/lucide-react.js.map
+#	frontend/node_modules/.vite/deps/react-dom_client.js
+#	frontend/node_modules/.vite/deps/react-dom_client.js.map
+#	frontend/node_modules/.vite/deps/react-router-dom.js
+#	frontend/node_modules/.vite/deps/react-router-dom.js.map
+#	frontend/node_modules/.vite/deps/react.js
+#	frontend/node_modules/.vite/deps/react_jsx-dev-runtime.js
+#	frontend/node_modules/.vite/deps/react_jsx-dev-runtime.js.map
+#	frontend/node_modules/.vite/deps/react_jsx-runtime.js
+#	frontend/src/App.tsx
+#	frontend/src/components/PlanFormModal.tsx

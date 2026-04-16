@@ -1,0 +1,15 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/Archana-verse/Avigo.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[remote "Avigo"]
+	url = https://github.com/Archana-verse/Avigo
+	fetch = +refs/heads/*:refs/remotes/Avigo/*
+[branch "master"]
+	vscode-merge-base = origin/master
